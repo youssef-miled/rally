@@ -1,0 +1,6 @@
+{
+  "name": "RALLY",
+  "description": "Your game. Your people. Your court. All-in-one sports campus management platform for court reservations, player matchmaking, F&B pre-ordering, and facility analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
